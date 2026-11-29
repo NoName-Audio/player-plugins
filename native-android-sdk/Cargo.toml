@@ -2,6 +2,7 @@
 name = "player-plugin-android-sdk"
 version = "0.1.0"
 edition = "2021"
+license = "GPL-3.0-only"
 [dependencies]
 player-plugin-sdk.workspace = true
 jni = "0.21"
